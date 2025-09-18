@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\KATUKU SUSMITHA\\source\\repos\\Signup\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D81F7FF9-0859-4E03-B5A1-5EF7B9A21B1F}|Signup\\Signup.csproj|c:\\users\\katuku susmitha\\source\\repos\\signup\\signup\\sushmitha\\signup.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D81F7FF9-0859-4E03-B5A1-5EF7B9A21B1F}|Signup\\Signup.csproj|solutionrelative:signup\\sushmitha\\signup.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D81F7FF9-0859-4E03-B5A1-5EF7B9A21B1F}|Signup\\Signup.csproj|c:\\users\\katuku susmitha\\source\\repos\\signup\\signup\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D81F7FF9-0859-4E03-B5A1-5EF7B9A21B1F}|Signup\\Signup.csproj|solutionrelative:signup\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D81F7FF9-0859-4E03-B5A1-5EF7B9A21B1F}|Signup\\Signup.csproj|c:\\users\\katuku susmitha\\source\\repos\\signup\\signup\\sushmitha\\signup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D81F7FF9-0859-4E03-B5A1-5EF7B9A21B1F}|Signup\\Signup.csproj|solutionrelative:signup\\sushmitha\\signup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D81F7FF9-0859-4E03-B5A1-5EF7B9A21B1F}|Signup\\Signup.csproj|c:\\users\\katuku susmitha\\source\\repos\\signup\\signup\\sushmitha\\signup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D81F7FF9-0859-4E03-B5A1-5EF7B9A21B1F}|Signup\\Signup.csproj|solutionrelative:signup\\sushmitha\\signup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Signup.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\KATUKU SUSMITHA\\source\\repos\\Signup\\Signup\\Sushmitha\\Signup.Designer.cs",
+              "RelativeDocumentMoniker": "Signup\\Sushmitha\\Signup.Designer.cs",
+              "ToolTip": "C:\\Users\\KATUKU SUSMITHA\\source\\repos\\Signup\\Signup\\Sushmitha\\Signup.Designer.cs",
+              "RelativeToolTip": "Signup\\Sushmitha\\Signup.Designer.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAwGQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T10:06:54.168Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\KATUKU SUSMITHA\\source\\repos\\Signup\\Signup\\Program.cs",
+              "RelativeDocumentMoniker": "Signup\\Program.cs",
+              "ToolTip": "C:\\Users\\KATUKU SUSMITHA\\source\\repos\\Signup\\Signup\\Program.cs",
+              "RelativeToolTip": "Signup\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T09:18:37.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Signup.cs",
+              "DocumentMoniker": "C:\\Users\\KATUKU SUSMITHA\\source\\repos\\Signup\\Signup\\Sushmitha\\Signup.cs",
+              "RelativeDocumentMoniker": "Signup\\Sushmitha\\Signup.cs",
+              "ToolTip": "C:\\Users\\KATUKU SUSMITHA\\source\\repos\\Signup\\Signup\\Sushmitha\\Signup.cs",
+              "RelativeToolTip": "Signup\\Sushmitha\\Signup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T05:49:04.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Signup.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\KATUKU SUSMITHA\\source\\repos\\Signup\\Signup\\Sushmitha\\Signup.cs",
+              "RelativeDocumentMoniker": "Signup\\Sushmitha\\Signup.cs",
+              "ToolTip": "C:\\Users\\KATUKU SUSMITHA\\source\\repos\\Signup\\Signup\\Sushmitha\\Signup.cs [Design]",
+              "RelativeToolTip": "Signup\\Sushmitha\\Signup.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T05:46:13.398Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
